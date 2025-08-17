@@ -1,0 +1,43 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Editor / IDE
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python build / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+
+# Environment / secrets
+.env
+.env.*
+secrets.yml
+
+# Data and large artifacts (do NOT commit big datasets or pickles)
+dataset.csv
+cleaned_data.csv
+*.csv
+*.pkl
+*.pickle
+
+# OS files
+.DS_Store
+Thumbs.db
