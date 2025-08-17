@@ -32,8 +32,6 @@ dist/
 secrets.yml
 
 # Data and large artifacts (do NOT commit big datasets or pickles)
-dataset.csv
-cleaned_data.csv
 *.csv
 *.pkl
 *.pickle
